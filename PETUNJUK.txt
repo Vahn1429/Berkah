@@ -1,0 +1,5 @@
+OUTLET BERKAH CELL
+
+Isi folder ini diunggah ke repository GitHub untuk GitHub Pages. File index.html adalah aplikasi utama. manifest.webmanifest dan icon-*.png digunakan untuk pemasangan aplikasi. sw.js membantu cache/offline.
+
+Data transaksi disimpan di localStorage browser HP, bukan di GitHub. Gunakan menu Backup secara berkala. Jangan hapus data browser atau data situs sebelum backup.
